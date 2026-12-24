@@ -94,7 +94,7 @@ docs/context/          notas de contexto enlazadas (ver §11)
 El contrato entre las dos sesiones:
 - Esa sesión escribe `supabase/migrations/` a partir del modelo de §3, configura RLS, Storage, Auth, crea las dos cuentas y deja `docs/SETUP_SUPABASE.md` con el estado.
 - Tu sesión consume **solo variables públicas** desde `.env.local` (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`). **Nunca** abras, imprimas ni pidas `.env.secrets` ni `.env.local`; cargalas a los comandos sin leerlas (ver `CLAUDE.md`).
-- Si cambiás el modelo de §3, **CONSULTAR** (afecta a la otra sesión). Cualquier cambio de esquema se pide a esa sesión escribiéndolo en `PROGRESS.md` bajo "Pedidos a la sesión de Supabase".
+- Si cambiás el modelo de §3, **CONSULTAR** (afecta a la otra sesión). Cualquier cambio de esquema se pide a esa sesión escribiéndolo en `ESTADO.md` bajo "Pedidos a la sesión de Supabase".
 - **H3 es flexible:** si cuando llegás a H3 el setup no está listo, seguí con H4 y H5 sobre `data/memory` y volvé a H3 después.
 
 ## 8. Despliegue (GitHub Pages)
@@ -149,9 +149,9 @@ Con eso se tiene que poder demostrar: "los chipá de los tres lugares, comparado
 
 **Contexto y consumo** (el usuario tiene límites de uso por ventana de 5 horas):
 - No podés borrar tu propio contexto. Lo que sí podés: trabajar por hitos, volcar lo aprendido a notas y delegar exploraciones a subagentes. El usuario hace `/clear` entre hitos.
-- Mantené `PROGRESS.md`: hito actual, qué está hecho y verificado, qué sigue, decisiones y su motivo, bloqueos, pedidos a la otra sesión. Actualizalo en cada commit.
+- Mantené `ESTADO.md`: hito actual, qué está hecho y verificado, qué sigue, decisiones y su motivo, bloqueos, pedidos a la otra sesión. Actualizalo en cada commit.
 - Mantené **notas de contexto** en `docs/context/`: archivos `.md` cortos y atómicos (uno por tema: modelo de datos, decisiones de UI, convenciones, riesgos) enlazados entre sí con links relativos y un `docs/context/README.md` como índice. Cuando una parte del trabajo termina, volcá lo importante ahí y seguí sin cargarlo en la conversación; releelo solo si lo necesitás.
-- Al retomar, **leé solo `CLAUDE.md`, `PROGRESS.md` y las notas que haga falta**, no todo el repo.
+- Al retomar, **leé solo `CLAUDE.md`, `ESTADO.md` y las notas que haga falta**, no todo el repo.
 
 **Graphify** (grafo de conocimiento del código):
 - Es una herramienta gratuita y de código abierto; el grafo del código se construye en local con tree-sitter, sin gastar tokens de modelo.
@@ -163,7 +163,7 @@ Con eso se tiene que poder demostrar: "los chipá de los tres lugares, comparado
 **Qué decidís vos y qué consultás:**
 - Decidí solo: detalles de implementación, nombres, estructura interna, dependencias menores.
 - **CONSULTAR siempre:** crear/borrar recursos externos, cualquier cosa que cueste dinero, cambios al modelo de §3, y todo lo irreversible (por ejemplo, hacer público el repo).
-- Si algo es ambiguo y la diferencia es material, preguntá una vez, de forma concreta. Si no es material, elegí y anotá el supuesto en `PROGRESS.md`.
+- Si algo es ambiguo y la diferencia es material, preguntá una vez, de forma concreta. Si no es material, elegí y anotá el supuesto en `ESTADO.md`.
 
 ## 12. Definición de terminado de la v1
 

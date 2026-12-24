@@ -4,7 +4,7 @@ App personal (PWA) para registrar lugares donde comemos, qué pedimos en cada vi
 
 ## Antes de empezar
 
-1. Leé `PROGRESS.md` primero. Después, solo lo necesario para el siguiente paso.
+1. Leé `ESTADO.md` primero. Después, solo lo necesario para el siguiente paso.
 2. Notas de contexto enlazadas en `docs/context/` (índice en `docs/context/README.md`). Cuando termines una parte, volcá lo importante ahí.
 
 ## Convenciones

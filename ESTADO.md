@@ -1,4 +1,4 @@
-# PROGRESS
+# ESTADO
 
 > Estado vivo del proyecto. Se actualiza en cada commit. Leer esto primero al retomar.
 
