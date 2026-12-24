@@ -8,7 +8,7 @@ Cómo está implementado el modelo de `BRIEF.md` §3 y dónde vive cada regla. A
 
 - `Dataset` = todo lo de una libreta (`places`, `items`, `visits`, `tastings`, `placePhotos`). Es chico: se carga entero y las reglas corren en memoria.
 - Agregado respecto del brief: `createdAt` en `Place`, `Visit`, `Tasting` y `PlacePhoto` (para ordenar de forma estable). No es un cambio de modelo: la base ya lleva `created_at`.
-- `NotebookMember.displayName`: nombre para mostrar quién cargó. **Pendiente de confirmar con la sesión de Supabase** de dónde sale (ver `PROGRESS.md`).
+- `NotebookMember.displayName`: nombre para mostrar quién cargó. **Pendiente de confirmar con la sesión de Supabase** de dónde sale (ver `ESTADO.md`).
 - `Tasting.priceTotal` y `wouldReorder` admiten `null` (dato no cargado).
 
 ## Reglas (todas puras, con tests)

@@ -22,7 +22,7 @@ Dejar listo en Supabase: base de datos con el modelo de `BRIEF.md` §3, segurida
 
 ## 3. Cómo trabajar
 
-1. Leé `CLAUDE.md`, `BRIEF.md` (§1, §3, §7) y `PROGRESS.md`.
+1. Leé `CLAUDE.md`, `BRIEF.md` (§1, §3, §7) y `ESTADO.md`.
 2. Trabajá en un *worktree* aparte para no pisar a la otra sesión:
    `git worktree add ../registro-comidas-supabase -b infra/supabase`
    Solo tocás `supabase/`, `docs/SETUP_SUPABASE.md` y, si hace falta, `.env.example`. **Nada de `src/`.**
@@ -51,13 +51,13 @@ Dejar listo en Supabase: base de datos con el modelo de `BRIEF.md` §3, segurida
 7. **Pruebas de RLS** (script reproducible): con una cuenta temporal que **no** sea miembro, comprobar que no puede leer ni escribir en ninguna tabla ni en el bucket; con una cuenta miembro, que sí. Borrar la cuenta temporal al terminar. Mostrar el resultado de cada prueba.
 8. **`.env.local`:** escribir las dos variables públicas y copiarlo a la carpeta principal del repo (`cp`, sin mostrar el contenido; el usuario te da la ruta si no la sabés).
 9. **`docs/SETUP_SUPABASE.md`:** estado (qué quedó hecho y verificado), `project ref`, cómo aplicar migraciones, cómo agregar una persona a la libreta (para sumar amigos más adelante), cómo rotar claves, y la línea **"LISTO PARA H3"** cuando todo esté verificado.
-10. Actualizá `PROGRESS.md` (sección "Estado de la sesión de Supabase").
+10. Actualizá `ESTADO.md` (sección "Estado de la sesión de Supabase").
 
 ## 6. Límites y consultas
 
 - **CONSULTAR** antes de: crear o borrar un proyecto, borrar datos, cualquier cambio que cueste dinero, aplicar el seed en producción, o cualquier acción irreversible.
 - No uses `supabase db reset` contra el proyecto remoto.
-- Si el modelo de `BRIEF.md` §3 necesita cambios, o la otra sesión pidió un cambio en `PROGRESS.md` ("Pedidos a la sesión de Supabase"), anotalo y hacelo en una migración nueva; nunca edites una migración ya aplicada.
+- Si el modelo de `BRIEF.md` §3 necesita cambios, o la otra sesión pidió un cambio en `ESTADO.md` ("Pedidos a la sesión de Supabase"), anotalo y hacelo en una migración nueva; nunca edites una migración ya aplicada.
 - Si algo no se puede automatizar, **no bloquees**: documentá en `docs/SETUP_SUPABASE.md` los pasos manuales exactos y seguí con el resto.
 
 ## 7. Entrega final

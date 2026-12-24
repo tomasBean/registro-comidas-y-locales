@@ -2,7 +2,7 @@
 
 App personal (PWA) para registrar los lugares donde comemos y qué pedimos en cada visita (puntaje, precio, comentario, foto), con mapa, lista de "quiero ir" y ranking propio.
 
-**Estado:** la app funciona completa con datos de ejemplo en memoria. Falta conectar el backend (Supabase), así que por ahora los cambios se pierden al recargar. Ver `PROGRESS.md`.
+**Estado:** la app funciona completa con datos de ejemplo en memoria. Falta conectar el backend (Supabase), así que por ahora los cambios se pierden al recargar. Ver `ESTADO.md`.
 
 ## Cómo correrlo
 
@@ -99,7 +99,7 @@ Las del brief: Vite, React, TypeScript, `vite-plugin-pwa`, React Router, Leaflet
 
 - `BRIEF.md` — qué hay que construir y cómo trabajar.
 - `BRIEF-SUPABASE.md` — configuración del backend (sesión aparte).
-- `PROGRESS.md` — estado vivo del proyecto.
+- `ESTADO.md` — estado vivo del proyecto.
 - `CLAUDE.md` — convenciones y reglas para el agente.
 - `docs/DEPLOY.md` — pasos para publicar en GitHub Pages.
 - `docs/context/` — notas de contexto enlazadas.
