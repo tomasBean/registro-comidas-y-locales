@@ -11,7 +11,7 @@ App personal (PWA) para registrar lugares donde comemos, qué pedimos en cada vi
 
 - Código, identificadores y comentarios en **inglés**; texto visible al usuario en **español rioplatense (es-AR)**.
 - Capas: `src/domain` (lógica pura) → `src/data` (repositorios) → `src/features` → `src/ui`. La UI no contiene lógica de negocio ni de datos.
-- Un hito = una rama = un PR hacia `main`. No push directo a `main`, no reescribir historia compartida, no mergear PR propios.
+- Un hito = una rama = un PR hacia `main`. No push directo a `main`, no reescribir historia compartida.
 
 ## Secretos (regla dura)
 
@@ -23,3 +23,4 @@ App personal (PWA) para registrar lugares donde comemos, qué pedimos en cada vi
 ## Consultar antes de
 
 Crear o borrar recursos externos, gastar dinero, cambiar el modelo de datos, hacer público el repo, o cualquier acción irreversible.
+
